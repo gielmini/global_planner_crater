@@ -49,7 +49,7 @@ base_grid = np.array([
 # SELECT 6 WAYPOINTS TO VISIT
 # (INDEXES OF all_waypoints)
 # --------------------------------------------------------------
-selected_idx = [0, 1, 2, 3, 4, 5]   # <-- CHANGE HERE
+selected_idx = [0, 1, 2, 3]   # <-- CHANGE HERE
 selected_wps = all_waypoints[selected_idx]
 
 # --------------------------------------------------------------
@@ -66,6 +66,7 @@ wp_grid[:, 1] = (route[:, 1] - min_y) / resolution
 # DILATE OBSTACLES (path width = 3 cells)
 # --------------------------------------------------------------
 safe_grid = dilate_obstacles(grid, radius=1)
+# safe_grid = grid  # <-- NO DILATION ATM
 
 # --------------------------------------------------------------
 # BUILD OPTIMAL CLOSED TOUR
@@ -100,5 +101,5 @@ px = [p[1] for p in path]
 plt.plot(px, py, "lime", linewidth=2, label="Optimal Path")
 
 plt.legend()
-plt.title("Global A* Optimal Path (Base → 6 selected → Base)")
+plt.title("Global A* Optimal Path (Base → 4 selected → Base)")
 plt.show()
