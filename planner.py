@@ -49,7 +49,7 @@ base_grid = np.array([
 # SELECT 6 WAYPOINTS TO VISIT
 # (INDEXES OF all_waypoints)
 # --------------------------------------------------------------
-selected_idx = [0, 1, 2, 3]   # <-- CHANGE HERE
+selected_idx = [0, 1, 4, 5]   # <-- CHANGE HERE
 selected_wps = all_waypoints[selected_idx]
 
 # --------------------------------------------------------------
@@ -89,7 +89,7 @@ plt.scatter(base_grid[0], base_grid[1], c='cyan', s=120, label="BASE S4")
 plt.scatter(all_wp_grid[:,0], all_wp_grid[:,1], c="orange", s=40, label="All 9 WPs")
 
 # selected
-plt.scatter(wp_grid[1:-1,0], wp_grid[1:-1,1], c="red", s=60, label="Selected 6")
+plt.scatter(wp_grid[1:-1,0], wp_grid[1:-1,1], c="red", s=60, label="Selected 4")
 
 # labels for all 9 waypoints
 for i,(x,y) in enumerate(all_wp_grid):

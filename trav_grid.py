@@ -5,8 +5,8 @@ import matplotlib.pyplot as plt
 # --------------------------------------------------------------
 # 0. PARAMETERS
 # --------------------------------------------------------------
-slope_thresh = 15.0
-rough_thresh = 0.05
+slope_thresh = 20.0
+rough_thresh = 0.1
 resolution = 0.1  # meters per cell (10 cm)
 
 # --------------------------------------------------------------
